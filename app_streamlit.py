@@ -19,9 +19,9 @@ from sklearn.metrics import (accuracy_score, confusion_matrix, f1_score, log_los
 from sklearn.tree import DecisionTreeClassifier, plot_tree
 
 # ---------------------------------------------------------------- DATOS
-AUTORES = "Quispe I. Jose A.  -  Jhon E. Quispe A."
+AUTORES = ""
 CURSO = "Estructuras de Datos Avanzadas"
-UNIVERSIDAD = ""
+UNIVERSIDAD = "UNAP"
 DOCENTE = ""
 
 BASE = os.path.dirname(os.path.abspath(__file__))
